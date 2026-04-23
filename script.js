@@ -108,7 +108,7 @@ async function sendMessage() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': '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'
+        'Authorization': 'Bearer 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'
       },
       body: JSON.stringify({
         model: 'llama-3.3-70b-versatile',
