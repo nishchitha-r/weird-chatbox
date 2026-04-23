@@ -108,7 +108,7 @@ async function sendMessage() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer YOUR_GROQ_API_KEY_HERE'
+        'Authorization': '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'
       },
       body: JSON.stringify({
         model: 'llama-3.3-70b-versatile',
