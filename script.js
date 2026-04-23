@@ -104,11 +104,11 @@ async function sendMessage() {
   showTyping();
 
   try {
-    const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    const response = await fetch('http://localhost:3000/chat', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer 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'
+        
       },
       body: JSON.stringify({
         model: 'llama-3.3-70b-versatile',
